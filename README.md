@@ -1,6 +1,7 @@
 # 🐍 My Python Journey: The Road to 144 
 
-Working through Exercism's Python track one exercise at a time.
+Working through Exercism's Python track one exercise at a time. 
+-Started DEC 2026. 
 
 ## 🛠 TEST & SEND:
 
