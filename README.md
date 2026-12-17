@@ -1,6 +1,6 @@
-# 🐍 My Python Journey: The Road to 144 (2026)
+# 🐍 My Python Journey: The Road to 144 
 
-My mission is to complete all 144 Exercism challenges by the end of 2026.
+Working through Exercism's Python track one exercise at a time.
 
 ## 🛠 TEST & SEND:
 
